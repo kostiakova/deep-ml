@@ -3,5 +3,4 @@ def vector_sum(a: list[int|float], b: list[int|float]) -> list[int|float]:
     # If vectors have different lengths, return -1.
     if len(a) != len(b):
         return -1
-    r:list[int|float] = [a[x] + b [x] for x in range(len(a))]
-    return r
+    return [a[x] + b [x] for x in range(len(a))]
