@@ -1,6 +1,8 @@
-def vector_sum(a: list[int|float], b: list[int|float]) -> list[int|float]:
+import torch
+
+def vector_sum(a: torch.Tensor, b: torch.Tensor) -> torch.Tensor | int:
     # Return the element-wise sum of vectors 'a' and 'b'.
     # If vectors have different lengths, return -1.
-    if len(a) != len(b):
+    if a.shape[0] != b.shape[0]:
         return -1
-    return [a[x] + b [x] for x in range(len(a))]
+    return a+b
